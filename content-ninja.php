@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Content Ninja – AI Content for WooCommerce and Blogs
  * Description:       Connects your WordPress site to Content Ninja with one click: AI-written blog posts arrive with images, category and SEO title/description.
- * Version:           1.4.0
+ * Version:           1.4.1
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Content Ninja
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CONTENT_NINJA_VERSION', '1.4.0' );
+define( 'CONTENT_NINJA_VERSION', '1.4.1' );
 define( 'CONTENT_NINJA_FILE', __FILE__ );
 
 /*

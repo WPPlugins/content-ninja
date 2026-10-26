@@ -4,7 +4,7 @@ Tags: ai, ai writer, content generator, seo, woocommerce
 Requires at least: 5.7
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,9 @@ Open the Content Ninja menu in your WordPress admin and click "Disconnect". Cont
 2. Connected: the site key, who approved it and when. Disconnect with one click at any time.
 
 == Changelog ==
+
+= 1.4.1 =
+* The status response now includes the store's weight and dimension units, so product texts can mention a product's weight and size with the right unit.
 
 = 1.4.0 =
 * Content Ninja no longer receives an application password. The plugin issues a key of its own, and every request is signed (HMAC-SHA256) with a timestamp and a one-time value, so requests cannot be replayed or modified.

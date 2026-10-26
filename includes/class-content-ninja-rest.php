@@ -144,6 +144,14 @@ final class Content_Ninja_Rest {
 				'plugin_version'  => CONTENT_NINJA_VERSION,
 				'wp_version'      => get_bloginfo( 'version' ),
 				'woo_version'     => defined( 'WC_VERSION' ) ? WC_VERSION : null,
+				// The store's weight and dimension units (1.4.1): WooCommerce stores only the number on the
+				// product ("48"); the unit ("kg", "cm") is a store setting, and the settings route is not exposed.
+				'units'           => defined( 'WC_VERSION' )
+					? array(
+						'weight'    => (string) get_option( 'woocommerce_weight_unit', '' ),
+						'dimension' => (string) get_option( 'woocommerce_dimension_unit', '' ),
+					)
+					: null,
 				'seo_plugin'      => Content_Ninja_Seo::active_plugin(),
 				'site_url'        => home_url(),
 				'site_name'       => get_bloginfo( 'name' ),
