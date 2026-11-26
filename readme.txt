@@ -2,9 +2,9 @@
 Contributors: tarkomatas
 Tags: ai, ai writer, content generator, seo, woocommerce
 Requires at least: 5.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.1
+Stable tag: 1.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,12 +31,13 @@ This plugin is the secure, one-click bridge between your WordPress site and your
 * **One-click connection, no account password** – you approve the connection in your WordPress admin, and the plugin issues a key of its own for Content Ninja and hands it over securely (server to server). No WordPress user password or application password ever leaves your site.
 * **Blog posts with everything** – title, content, excerpt, category, images uploaded to your media library and the featured image.
 * **SEO fields** – the SEO title and description of posts, WooCommerce products and product categories are written into Yoast SEO or Rank Math.
+* **Category text below the products** – a WooCommerce product category has one description, shown above the products. Content Ninja can also write a longer text for each category; the plugin stores it in a field of its own and shows it on the category page below the product list (first page only). The text stays visible as long as the plugin is active; if you deactivate or delete the plugin, it disappears from the page.
 * **Login safety net** – some plugins (for example Elementor Pro) resolve the visitor so early that REST logins fail. The plugin makes its own signed requests work regardless; other applications and your own logins are not affected.
 * **Content only, never administration** – the key is locked to content work: posts, pages, categories, media, WooCommerce products and product categories. It cannot install, change or remove plugins or themes, manage users, change settings or run updates – even if the approving user is an administrator.
 * **Signed requests** – the key itself never travels with a request. Each request carries an HMAC-SHA256 signature of the method, route, query, timestamp, a one-time value and the body, so a captured request cannot be replayed or modified.
 * **You stay in control** – the key only works while this plugin is active: deactivate it and the access stops at once. You can also disconnect on the plugin's page at any time, and uninstalling removes the key.
 
-The plugin is thin on purpose: it only handles the connection, the login safety net, the SEO fields and a status endpoint. Everything else uses the standard WordPress REST API.
+The plugin is thin on purpose: it only handles the connection, the login safety net, the SEO fields, the category text below the products and a status endpoint. Everything else uses the standard WordPress REST API.
 
 **A Content Ninja account is required.** Content Ninja is a paid subscription service (https://getcontentninja.com); this plugin is free and only connects your site to it. Without an account the plugin does nothing.
 
@@ -112,6 +113,9 @@ Open the Content Ninja menu in your WordPress admin and click "Disconnect". Cont
 2. Connected: the site key, who approved it and when. Disconnect with one click at any time.
 
 == Changelog ==
+
+= 1.5.0 =
+* Category text below the products: Content Ninja can write a longer text for each WooCommerce product category, shown on the category page below the product list and the pagination (first page only). The category edit screen shows it read-only.
 
 = 1.4.1 =
 * The status response now includes the store's weight and dimension units, so product texts can mention a product's weight and size with the right unit.

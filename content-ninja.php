@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Content Ninja – AI Content for WooCommerce and Blogs
  * Description:       Connects your WordPress site to Content Ninja with one click: AI-written blog posts arrive with images, category and SEO title/description.
- * Version:           1.4.1
+ * Version:           1.5.0
  * Requires at least: 5.7
  * Requires PHP:      7.4
  * Author:            Content Ninja
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CONTENT_NINJA_VERSION', '1.4.1' );
+define( 'CONTENT_NINJA_VERSION', '1.5.0' );
 define( 'CONTENT_NINJA_FILE', __FILE__ );
 
 /*
@@ -37,6 +37,7 @@ require_once __DIR__ . '/includes/class-content-ninja-auth.php';
 require_once __DIR__ . '/includes/class-content-ninja-key.php';
 require_once __DIR__ . '/includes/class-content-ninja-scope.php';
 require_once __DIR__ . '/includes/class-content-ninja-seo.php';
+require_once __DIR__ . '/includes/class-content-ninja-below.php';
 require_once __DIR__ . '/includes/class-content-ninja-rest.php';
 require_once __DIR__ . '/includes/class-content-ninja-admin.php';
 
@@ -47,4 +48,6 @@ Content_Ninja_Key::init();
 // Content Ninja's requests can only do content work — never administration (see the class).
 Content_Ninja_Scope::init();
 Content_Ninja_Rest::init();
+// The long category text below the products (WooCommerce product categories).
+Content_Ninja_Below::init();
 Content_Ninja_Admin::init();
